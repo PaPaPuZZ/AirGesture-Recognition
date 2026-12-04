@@ -13,6 +13,7 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 OUT_DIR = REPO_ROOT / "data/numbers/board_pose_study_40ms/remediation"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 TRIALS = 10
+TASK_ID = "numbers_0_9"
 REMEDIATION_ID = "CERT_20261115_TARGETED_V1"
 POSES = {"1": "BOARD_FACE_UP", "2": "BOARD_FACE_DOWN", "3": "BOARD_FACE_VERTICAL"}
 TARGETS = {
@@ -49,6 +50,7 @@ def metadata() -> dict:
     notes = input("Notes [optional]: ").strip()
     path = OUT_DIR / f"numbers_0_9_40ms_remediation_{participant}_{session}_{pose}.csv"
     return {
+        "task_id": TASK_ID,
         "participant_id": participant,
         "session_id": session,
         "dominant_hand": hand,
