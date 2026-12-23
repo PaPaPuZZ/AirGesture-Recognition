@@ -1,0 +1,17 @@
+{
+  "task": "letters",
+  "finished": true,
+  "target": "SUCCESS",
+  "first_prediction_stream": "SUCCFEESS",
+  "unresolved_first_prediction": null,
+  "final_output": "SUCCESS",
+  "valid_attempts_logged": 9,
+  "capture_failures": 0,
+  "retries": 0,
+  "corrections_and_backspaces": 2,
+  "wall_seconds": 186.2955052498728,
+  "first_stream_exact": false,
+  "final_exact": true,
+  "first_stream_CER": 0.2857142857142857,
+  "final_CER": 0.0
+}

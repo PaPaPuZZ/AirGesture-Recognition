@@ -1,0 +1,11 @@
+{
+  "source": "data/continuous_50ms_v2/V2_NUM_CONTROLLED_01/20261221_211500/stream.csv",
+  "source_sha256": "109edfead5ff292f21b02e5eb90d87d8167109943d007cd0a3114ca5aa2d2fca",
+  "segmentation": "results/continuous_50ms/segmentation_v2/20261221_232533_812132",
+  "window_samples": 80,
+  "sampling_interval_ms": 50,
+  "padding_used": false,
+  "interpolation_used": false,
+  "gesture_labels_verified": false,
+  "formal_evaluation_approved": false
+}

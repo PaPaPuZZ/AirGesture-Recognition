@@ -1,0 +1,21 @@
+{
+  "source_files": {
+    "STATIC": "data/continuous_50ms_v2/V2_REST_STATIC_01/20261221_210938/stream.csv",
+    "HELD": "data/continuous_50ms_v2/V2_REST_HELD_01/20261221_211312/stream.csv",
+    "NUMBERS": "data/continuous_50ms_v2/V2_NUM_CONTROLLED_01/20261221_211500/stream.csv"
+  },
+  "source_hashes": {
+    "STATIC": "5bd38705cafbddec5abc09e10f8651b325de4facaa8c5e3c5a124874bc2c4168",
+    "HELD": "8d8919b97cac6b2d2a0098ffa14c13060b35d8fd31da810b25fae4238f38d044",
+    "NUMBERS": "109edfead5ff292f21b02e5eb90d87d8167109943d007cd0a3114ca5aa2d2fca"
+  },
+  "gravity_references": {
+    "STATIC": 9.894541443068345,
+    "HELD": 9.788986736550163,
+    "NUMBERS": 9.788986736550163
+  },
+  "configurations_tested": 108,
+  "expected_characters": 10,
+  "gesture_boundaries_verified": false,
+  "formal_evaluation_approved": false
+}

@@ -1,0 +1,15 @@
+{
+  "candidate": "candidate_01",
+  "target": "0123456789",
+  "detected_segments": 10,
+  "classified_windows": 9,
+  "rejected_windows": 1,
+  "uncertain_predictions": 5,
+  "automatic_output": "022457799",
+  "output_with_rejections": "0224?57799",
+  "exact_match": false,
+  "exploratory_edit_distance": 4,
+  "exploratory_CER_percent": 40.0,
+  "median_inference_ms": 50.31408369541168,
+  "p95_inference_ms": 86.95170003920792
+}

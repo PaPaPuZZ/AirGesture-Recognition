@@ -1,0 +1,42 @@
+{
+  "epochs": 60,
+  "seed": 42,
+  "tensorflow": "2.16.2",
+  "classes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z"
+  ],
+  "inputs": {
+    "data/letters/board_pose_study_40ms/letters_A_Z_40ms_PaPaPuZZ_PaPaPuZZ_AZ40_FACE_VERTICAL_01_BOARD_FACE_VERTICAL.csv": "6bc818fe0c53cc990b45eec1d496a3721bd5e769d95b83cd0e85b8b48ae5ca64",
+    "data/letters/board_pose_study_40ms/letters_A_Z_40ms_PaPaPuZZ_AZ40_FACE_VERTICAL_02_BOARD_FACE_VERTICAL.csv": "70c30ed7c944586ec088c113a85e5c8b59777b08158d76544220b9f3fd3740a3",
+    "data/letters/board_pose_study_40ms/letters_A_Z_40ms_PaPaPuZZ_AZ40_FACE_VERTICAL_03_BOARD_FACE_VERTICAL.csv": "f14d3673f55a77fb6423b299ae20888a593de55fde56b78da570906f485b7bdb",
+    "results/letters/board_pose_study_40ms/vertical_multisession/certification/letters_A_Z_40ms_vertical_20261212_181756_raw.csv": "85b5b40afe0e81a784c177fab383fdbe87bd05a5201bbf7375da8f75b5b27c77",
+    "results/letters/board_pose_study_40ms/vertical_multisession/certification/letters_A_Z_40ms_vertical_20261212_181756_results.csv": "0f7e0302c9deae8a98868ed283041407d44d80d162e06a7b1279d242380407e9",
+    "results/letters/board_pose_study_40ms/vertical_multisession/certification/letters_A_Z_40ms_vertical_20261212_192604_raw.csv": "5f989dc491038507ceb8608ba83c29daf85309acdbb703cc05c8253eebc9e595",
+    "results/letters/board_pose_study_40ms/vertical_multisession/certification/letters_A_Z_40ms_vertical_20261212_192604_results.csv": "96967ed7f943b13c6d206b2b5bfbac711ff1141b907c4676ac511be148fd4b23"
+  }
+}

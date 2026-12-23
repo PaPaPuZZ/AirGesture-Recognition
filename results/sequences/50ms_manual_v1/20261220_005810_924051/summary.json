@@ -1,0 +1,17 @@
+{
+  "task": "numbers",
+  "finished": true,
+  "target": "2026",
+  "first_prediction_stream": "3226",
+  "unresolved_first_prediction": null,
+  "final_output": "2026",
+  "valid_attempts_logged": 6,
+  "capture_failures": 0,
+  "retries": 2,
+  "corrections_and_backspaces": 0,
+  "wall_seconds": 550.7848589997739,
+  "first_stream_exact": false,
+  "final_exact": true,
+  "first_stream_CER": 0.5,
+  "final_CER": 0.0
+}

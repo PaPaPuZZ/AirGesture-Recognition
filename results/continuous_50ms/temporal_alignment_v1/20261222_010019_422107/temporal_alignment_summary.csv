@@ -1,0 +1,3 @@
+candidate,segments_analyzed,windows_tested,stable_segments,sensitive_segments,mean_prediction_agreement_percent,highest_score_output,original_output
+candidate_01,9,71,3,6,75.13057929724596,022457899,022457799
+candidate_03,10,81,3,7,72.0580808080808,0422457899,0722457499

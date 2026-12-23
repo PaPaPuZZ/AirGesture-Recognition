@@ -1,0 +1,24 @@
+Task: numbers_0_9
+Protocol: MPU6050_100X6_40MS_4S
+Rows: 300
+Feature mode: raw_plus_magnitude_288
+Model: Random Forest
+Grouped accuracy: 0.423333
+Grouped balanced accuracy: 0.423333
+Grouped macro F1: 0.414066
+
+          feature_mode               model  random_accuracy  random_balanced_accuracy  random_macro_f1  grouped_accuracy  grouped_balanced_accuracy  grouped_macro_f1
+raw_plus_magnitude_288       Random Forest         0.853333                  0.853333         0.851939          0.423333                   0.423333          0.414066
+          magnitude_72       Random Forest         0.646667                  0.646667         0.632788          0.410000                   0.410000          0.401209
+          raw_axis_216       Random Forest         0.873333                  0.873333         0.872149          0.406667                   0.406667          0.393691
+          magnitude_72 Logistic Regression         0.623333                  0.623333         0.623353          0.390000                   0.390000          0.386818
+          raw_axis_216 Logistic Regression         0.843333                  0.843333         0.842574          0.376667                   0.376667          0.371970
+raw_plus_magnitude_288 Logistic Regression         0.870000                  0.870000         0.870138          0.346667                   0.346667          0.342307
+raw_plus_magnitude_288             RBF SVM         0.886667                  0.886667         0.887351          0.333333                   0.333333          0.317239
+          raw_axis_216             RBF SVM         0.893333                  0.893333         0.894461          0.326667                   0.326667          0.325107
+          magnitude_72             RBF SVM         0.643333                  0.643333         0.647281          0.306667                   0.306667          0.303241
+
+      held_out_pose  rows  accuracy  balanced_accuracy  macro_f1
+      BOARD_FACE_UP   100      0.36               0.36  0.319332
+    BOARD_FACE_DOWN   100      0.51               0.51  0.517580
+BOARD_FACE_VERTICAL   100      0.40               0.40  0.375861

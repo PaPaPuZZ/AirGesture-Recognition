@@ -1,0 +1,13 @@
+{
+  "task": "numbers",
+  "finished": false,
+  "target": "2026",
+  "first_prediction_stream": "",
+  "unresolved_first_prediction": null,
+  "final_output": "",
+  "valid_attempts_logged": 0,
+  "capture_failures": 0,
+  "retries": 0,
+  "corrections_and_backspaces": 0,
+  "wall_seconds": 20.46425158251077
+}

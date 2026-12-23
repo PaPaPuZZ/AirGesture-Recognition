@@ -1,0 +1,61 @@
+40 MS VERTICAL A-Z MULTISESSION TRAINING SUMMARY
+======================================================================
+Rows: 390
+Sessions: 3
+Feature mode: raw_axis_216
+Model: Random Forest
+Session-holdout accuracy: 0.7974
+Session-holdout balanced accuracy: 0.7974
+Session-holdout macro F1: 0.7947
+
+FINAL COMPARISON
+          feature_mode               model  random_accuracy  random_balanced_accuracy  random_macro_f1  session_holdout_accuracy  session_holdout_balanced_accuracy  session_holdout_macro_f1
+          raw_axis_216       Random Forest         0.889744                  0.889744         0.889002                  0.797436                           0.797436                  0.794738
+          raw_axis_216 Logistic Regression         0.869231                  0.869231         0.869490                  0.769231                           0.769231                  0.766125
+raw_plus_magnitude_288       Random Forest         0.882051                  0.882051         0.881591                  0.764103                           0.764103                  0.758677
+raw_plus_magnitude_288 Logistic Regression         0.871795                  0.871795         0.871779                  0.746154                           0.746154                  0.743262
+          raw_axis_216             RBF SVM         0.848718                  0.848718         0.850068                  0.684615                           0.684615                  0.693742
+raw_plus_magnitude_288             RBF SVM         0.805128                  0.805128         0.809223                  0.648718                           0.648718                  0.657861
+          magnitude_72       Random Forest         0.520513                  0.520513         0.499560                  0.392308                           0.392308                  0.371658
+          magnitude_72 Logistic Regression         0.469231                  0.469231         0.467723                  0.358974                           0.358974                  0.360937
+          magnitude_72             RBF SVM         0.466667                  0.466667         0.460111                  0.333333                           0.333333                  0.323406
+
+SESSION DIRECTION RESULTS
+              held_out_session  test_rows  accuracy  balanced_accuracy  macro_f1
+         AZ40_FACE_VERTICAL_02        130  0.753846           0.753846  0.744308
+         AZ40_FACE_VERTICAL_03        130  0.823077           0.823077  0.809133
+PaPaPuZZ_AZ40_FACE_VERTICAL_01        130  0.815385           0.815385  0.810916
+
+SESSION-HELD-OUT CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+           A     0.9000    0.6000    0.7200        15
+           B     0.7500    0.8000    0.7742        15
+           C     1.0000    0.9333    0.9655        15
+           D     0.7857    0.7333    0.7586        15
+           E     0.7857    0.7333    0.7586        15
+           F     0.7857    0.7333    0.7586        15
+           G     0.8571    0.8000    0.8276        15
+           H     0.6923    0.6000    0.6429        15
+           I     0.8235    0.9333    0.8750        15
+           J     0.7895    1.0000    0.8824        15
+           K     0.6667    0.8000    0.7273        15
+           L     0.7333    0.7333    0.7333        15
+           M     0.8462    0.7333    0.7857        15
+           N     0.7222    0.8667    0.7879        15
+           O     0.6923    0.6000    0.6429        15
+           P     0.7647    0.8667    0.8125        15
+           Q     0.6364    0.4667    0.5385        15
+           R     0.8235    0.9333    0.8750        15
+           S     0.9286    0.8667    0.8966        15
+           T     0.9333    0.9333    0.9333        15
+           U     0.8667    0.8667    0.8667        15
+           V     0.7059    0.8000    0.7500        15
+           W     0.7143    0.6667    0.6897        15
+           X     0.6667    0.8000    0.7273        15
+           Y     1.0000    1.0000    1.0000        15
+           Z     0.9333    0.9333    0.9333        15
+
+    accuracy                         0.7974       390
+   macro avg     0.8001    0.7974    0.7947       390
+weighted avg     0.8001    0.7974    0.7947       390

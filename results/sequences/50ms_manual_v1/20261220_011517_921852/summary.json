@@ -1,0 +1,17 @@
+{
+  "task": "numbers",
+  "finished": true,
+  "target": "999",
+  "first_prediction_stream": "999",
+  "unresolved_first_prediction": null,
+  "final_output": "999",
+  "valid_attempts_logged": 3,
+  "capture_failures": 1,
+  "retries": 0,
+  "corrections_and_backspaces": 0,
+  "wall_seconds": 98.49030354246497,
+  "first_stream_exact": true,
+  "final_exact": true,
+  "first_stream_CER": 0.0,
+  "final_CER": 0.0
+}

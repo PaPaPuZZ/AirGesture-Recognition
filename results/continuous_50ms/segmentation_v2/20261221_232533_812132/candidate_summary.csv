@@ -1,0 +1,10 @@
+candidate,session,samples,segments,eligible_windows,maximum_duration_segments,strict_eligible_windows
+1,STATIC,1197,0,0,0,0
+1,HELD,1197,1,0,1,0
+1,NUMBERS,1795,10,8,0,8
+2,STATIC,1197,0,0,0,0
+2,HELD,1197,1,0,1,0
+2,NUMBERS,1795,10,8,0,8
+3,STATIC,1197,0,0,0,0
+3,HELD,1197,1,0,1,0
+3,NUMBERS,1795,11,9,0,9

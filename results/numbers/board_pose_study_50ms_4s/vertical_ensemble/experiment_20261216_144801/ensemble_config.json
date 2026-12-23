@@ -1,0 +1,30 @@
+{
+  "task": "numbers",
+  "classes": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "RF_weight": 0.81,
+  "CNN_weight": 0.09,
+  "DTW_weight": 0.1,
+  "RF_model": "results/numbers/board_pose_study_50ms_4s/vertical_hybrid/grouped_fusion_20261216_012006/random_forest.pkl",
+  "CNN_model": "results/numbers/board_pose_study_50ms_4s/vertical_cnn/epochs_60_seed_42/vertical_cnn.keras",
+  "DTW_model": "results/numbers/board_pose_study_50ms_4s/vertical_dtw/experiment_20261216_133331/dtw_model.npz",
+  "training_hashes": {
+    "data/numbers/board_pose_study_50ms_4s/numbers_0_9_50ms_PaPaPuZZ_NUM50_FACE_VERTICAL_01_BOARD_FACE_VERTICAL.csv": "0989b978b39305dd6dd7f18bbb166f780acba94b16bc9f374bb7332c99d1a1e4",
+    "data/numbers/board_pose_study_50ms_4s/numbers_0_9_50ms_PaPaPuZZ_NUM50_FACE_VERTICAL_02_BOARD_FACE_VERTICAL.csv": "befd6486d0f461a6c02d3ed3ee5146a190d5fb34e8c1c43dd29574c505da011b",
+    "data/numbers/board_pose_study_50ms_4s/numbers_0_9_50ms_PaPaPuZZ_NUM50_FACE_VERTICAL_03_BOARD_FACE_VERTICAL.csv": "cf53ebcb870b31fcb4cc7edcb0ec4a34d74ae6716bbcdeef69b9ba96228141be"
+  },
+  "test_hashes": {
+    "data/numbers/board_pose_study_50ms_4s/numbers_0_9_50ms_PaPaPuZZ_NUM50_FACE_VERTICAL_TEST_01_BOARD_FACE_VERTICAL.csv": "6f5a746d9d14ef6996d4ca8f8f81c2eb8a09583246e87785b80d1ed9486e8576",
+    "data/numbers/board_pose_study_50ms_4s/numbers_0_9_50ms_PaPaPuZZ_NUM50_FACE_VERTICAL_TEST_02_BOARD_FACE_VERTICAL.csv": "55d4024cc1a43e3bdd8ff3708950fd0cfa99ff2df8c5b27d02168a079599aa8d"
+  }
+}

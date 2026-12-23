@@ -1,0 +1,46 @@
+{
+  "task": "letters",
+  "classes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z"
+  ],
+  "RF_weight": 0.675,
+  "CNN_weight": 0.075,
+  "DTW_weight": 0.25,
+  "RF_model": "results/letters/board_pose_study_50ms_4s/vertical_hybrid/grouped_fusion_20261216_011932/random_forest.pkl",
+  "CNN_model": "results/letters/board_pose_study_50ms_4s/vertical_cnn/epochs_60_seed_42/vertical_cnn.keras",
+  "DTW_model": "results/letters/board_pose_study_50ms_4s/vertical_dtw/experiment_20261216_142454/dtw_model.npz",
+  "training_hashes": {
+    "data/letters/board_pose_study_50ms_4s/letters_A_Z_50ms_PaPaPuZZ_AZ50_FACE_VERTICAL_01_BOARD_FACE_VERTICAL.csv": "923cbac902508cd689cb2a7d2b3a1377f2251ef69b3fd55daf517e95e9b301f5",
+    "data/letters/board_pose_study_50ms_4s/letters_A_Z_50ms_PaPaPuZZ_AZ50_FACE_VERTICAL_02_BOARD_FACE_VERTICAL.csv": "e9245cca52133f5218f29b1efc62a4a8ab36d23b4dbb56172857cf45a0b35405",
+    "data/letters/board_pose_study_50ms_4s/letters_A_Z_50ms_PaPaPuZZ_AZ50_FACE_VERTICAL_03_BOARD_FACE_VERTICAL.csv": "709c2f46007be46e77c747847e5cef27ad5abe6ea23fbeb6e8d2afe31dbb489b"
+  },
+  "test_hashes": {
+    "data/letters/board_pose_study_50ms_4s/letters_A_Z_50ms_PaPaPuZZ_AZ50_FACE_VERTICAL_TEST_01_BOARD_FACE_VERTICAL.csv": "bb418464aa61a6d988eb51b4a0b8870adc49ec4a2cfaca0b745147a4c83af967",
+    "data/letters/board_pose_study_50ms_4s/letters_A_Z_50ms_PaPaPuZZ_AZ50_FACE_VERTICAL_TEST_02_BOARD_FACE_VERTICAL.csv": "e14b8b6b87c9cc755a35ea433f9376d563da4fe297cd3461a38abe1f7126cd52"
+  }
+}

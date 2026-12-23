@@ -1,0 +1,11 @@
+Mode: targeted
+Pose: BOARD_FACE_VERTICAL
+Overall: 9/10
+Accuracy: 0.9000
+
+9: 9/10 (90.0%)
+
+Targeted >=80% per class: PASS
+
+Raw: /Users/nickpuzzo/Desktop/AirGesture-Recognition/results/numbers/board_pose_study_40ms/multisession/remediation/certification/numbers_0_9_40ms_remediated_targeted_BOARD_FACE_VERTICAL_20261205_181203_raw.csv
+Results: /Users/nickpuzzo/Desktop/AirGesture-Recognition/results/numbers/board_pose_study_40ms/multisession/remediation/certification/numbers_0_9_40ms_remediated_targeted_BOARD_FACE_VERTICAL_20261205_181203_results.csv

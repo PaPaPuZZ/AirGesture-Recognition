@@ -1,0 +1,17 @@
+{
+  "task": "letters",
+  "finished": true,
+  "target": "WORLD",
+  "first_prediction_stream": "WORLD",
+  "unresolved_first_prediction": null,
+  "final_output": "WORLD",
+  "valid_attempts_logged": 5,
+  "capture_failures": 0,
+  "retries": 0,
+  "corrections_and_backspaces": 0,
+  "wall_seconds": 77.57148370798677,
+  "first_stream_exact": true,
+  "final_exact": true,
+  "first_stream_CER": 0.0,
+  "final_CER": 0.0
+}

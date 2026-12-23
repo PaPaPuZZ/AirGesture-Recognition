@@ -1,0 +1,4 @@
+candidate,target,detected_segments,classified_windows,rejected_windows,uncertain_predictions,automatic_output,output_with_rejections,exact_match,exploratory_edit_distance,exploratory_CER_percent,median_inference_ms,p95_inference_ms
+candidate_01,0123456789,10,9,1,5,022457799,0224?57799,False,4,40.0,50.31408369541168,86.95170003920792
+candidate_02,0123456789,10,9,1,5,022457799,0224?57799,False,4,40.0,51.08883325010538,102.83582545816896
+candidate_03,0123456789,11,10,1,6,0722457499,07224?57499,False,5,50.0,50.737750716507435,51.529029197990894

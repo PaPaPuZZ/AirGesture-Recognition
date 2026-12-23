@@ -1,0 +1,17 @@
+{
+  "task": "letters",
+  "finished": true,
+  "target": "HELLO WORLD",
+  "first_prediction_stream": "HELLO WORLD",
+  "unresolved_first_prediction": null,
+  "final_output": "HELLO WORLD",
+  "valid_attempts_logged": 10,
+  "capture_failures": 1,
+  "retries": 0,
+  "corrections_and_backspaces": 0,
+  "wall_seconds": 287.1321560414508,
+  "first_stream_exact": true,
+  "final_exact": true,
+  "first_stream_CER": 0.0,
+  "final_CER": 0.0
+}

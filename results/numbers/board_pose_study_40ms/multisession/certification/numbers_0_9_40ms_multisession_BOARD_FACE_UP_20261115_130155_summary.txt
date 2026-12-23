@@ -1,0 +1,22 @@
+40 MS MULTISESSION NUMERIC CERTIFICATION
+============================================================
+Strategy: pose_routed
+Model: Random Forest
+Feature mode: raw_plus_magnitude_288
+Pose: BOARD_FACE_UP
+Overall: 43/50
+Accuracy: 0.8600
+
+0: 4/5
+1: 5/5
+2: 4/5
+3: 2/5
+4: 5/5
+5: 5/5
+6: 3/5
+7: 5/5
+8: 5/5
+9: 5/5
+
+Raw data: /Users/nickpuzzo/Desktop/AirGesture-Recognition/results/numbers/board_pose_study_40ms/multisession/certification/numbers_0_9_40ms_multisession_BOARD_FACE_UP_20261115_130155_raw.csv
+Results: /Users/nickpuzzo/Desktop/AirGesture-Recognition/results/numbers/board_pose_study_40ms/multisession/certification/numbers_0_9_40ms_multisession_BOARD_FACE_UP_20261115_130155_results.csv

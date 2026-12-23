@@ -1,0 +1,61 @@
+40 MS NUMERIC MULTISESSION TRAINING SUMMARY
+======================================================================
+Rows: 300
+Sessions: 6
+Strategy: pose_routed
+Feature mode: raw_plus_magnitude_288
+Model: Random Forest
+Round-holdout accuracy: 0.7200
+Round-holdout balanced accuracy: 0.7200
+Round-holdout macro F1: 0.7243
+Session-holdout accuracy: 0.7200
+
+FINAL COMPARISON
+   strategy           feature_mode               model  random_accuracy  random_balanced_accuracy  random_macro_f1  session_holdout_accuracy  session_holdout_balanced_accuracy  session_holdout_macro_f1  round_holdout_accuracy  round_holdout_balanced_accuracy  round_holdout_macro_f1
+pose_routed raw_plus_magnitude_288       Random Forest         0.950000                  0.950000         0.949944                  0.720000                           0.720000                  0.724313                0.720000                         0.720000                0.724313
+     shared raw_plus_magnitude_288       Random Forest         0.850000                  0.850000         0.848261                  0.743333                           0.743333                  0.739004                0.720000                         0.720000                0.721478
+pose_routed           raw_axis_216       Random Forest         0.956667                  0.956667         0.956740                  0.716667                           0.716667                  0.719487                0.716667                         0.716667                0.719487
+     shared           raw_axis_216       Random Forest         0.880000                  0.880000         0.879307                  0.740000                           0.740000                  0.732521                0.706667                         0.706667                0.704349
+     shared raw_plus_magnitude_288             RBF SVM         0.886667                  0.886667         0.887351                  0.720000                           0.720000                  0.728855                0.703333                         0.703333                0.702135
+     shared           raw_axis_216             RBF SVM         0.893333                  0.893333         0.894461                  0.713333                           0.713333                  0.719606                0.700000                         0.700000                0.705988
+     shared raw_plus_magnitude_288 Logistic Regression         0.870000                  0.870000         0.870138                  0.703333                           0.703333                  0.710896                0.690000                         0.690000                0.689836
+pose_routed           raw_axis_216 Logistic Regression         0.920000                  0.920000         0.919410                  0.666667                           0.666667                  0.667760                0.666667                         0.666667                0.667760
+     shared           raw_axis_216 Logistic Regression         0.843333                  0.843333         0.842574                  0.710000                           0.710000                  0.716741                0.640000                         0.640000                0.642428
+pose_routed raw_plus_magnitude_288 Logistic Regression         0.913333                  0.913333         0.912453                  0.636667                           0.636667                  0.633868                0.636667                         0.636667                0.633868
+pose_routed           raw_axis_216             RBF SVM         0.903333                  0.903333         0.903941                  0.620000                           0.620000                  0.618009                0.620000                         0.620000                0.618009
+pose_routed raw_plus_magnitude_288             RBF SVM         0.890000                  0.890000         0.891249                  0.573333                           0.573333                  0.569900                0.573333                         0.573333                0.569900
+     shared           magnitude_72       Random Forest         0.636667                  0.636667         0.622351                  0.533333                           0.533333                  0.518971                0.510000                         0.510000                0.498511
+     shared           magnitude_72 Logistic Regression         0.623333                  0.623333         0.623353                  0.503333                           0.503333                  0.499750                0.486667                         0.486667                0.484568
+pose_routed           magnitude_72       Random Forest         0.680000                  0.680000         0.673095                  0.476667                           0.476667                  0.472300                0.476667                         0.476667                0.472300
+     shared           magnitude_72             RBF SVM         0.643333                  0.643333         0.647281                  0.486667                           0.486667                  0.494969                0.456667                         0.456667                0.459274
+pose_routed           magnitude_72 Logistic Regression         0.693333                  0.693333         0.692065                  0.403333                           0.403333                  0.405756                0.403333                         0.403333                0.405756
+pose_routed           magnitude_72             RBF SVM         0.666667                  0.666667         0.672308                  0.353333                           0.353333                  0.351333                0.353333                         0.353333                0.351333
+
+PER-POSE ROUND-HOLDOUT RESULTS
+               pose  rows  accuracy  balanced_accuracy  macro_f1
+      BOARD_FACE_UP   100      0.51               0.51  0.496972
+    BOARD_FACE_DOWN   100      0.68               0.68  0.644847
+BOARD_FACE_VERTICAL   100      0.97               0.97  0.969424
+
+BIDIRECTIONAL ROUND RESULTS
+   strategy  held_out_round  train_rows  test_rows  accuracy  balanced_accuracy  macro_f1
+pose_routed               1         150        150  0.713333           0.713333  0.728100
+pose_routed               2         150        150  0.726667           0.726667  0.722345
+
+ROUND-HELD-OUT CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+           0     0.4286    0.7000    0.5316        30
+           1     0.7188    0.7667    0.7419        30
+           2     0.8276    0.8000    0.8136        30
+           3     0.7200    0.6000    0.6545        30
+           4     0.7838    0.9667    0.8657        30
+           5     0.8636    0.6333    0.7308        30
+           6     0.9048    0.6333    0.7451        30
+           7     0.7037    0.6333    0.6667        30
+           8     0.7097    0.7333    0.7213        30
+           9     0.8148    0.7333    0.7719        30
+
+    accuracy                         0.7200       300
+   macro avg     0.7475    0.7200    0.7243       300
+weighted avg     0.7475    0.7200    0.7243       300

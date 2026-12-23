@@ -1,0 +1,5 @@
+session,samples,segments,eligible_windows,maximum_duration_segments
+STREAM_REST_01,1197,0,0,0
+STREAM_MOTION_01,1197,9,0,4
+STREAM_RELIABILITY_01,3589,15,5,6
+STREAM_SEQUENCE_01,1197,7,2,2

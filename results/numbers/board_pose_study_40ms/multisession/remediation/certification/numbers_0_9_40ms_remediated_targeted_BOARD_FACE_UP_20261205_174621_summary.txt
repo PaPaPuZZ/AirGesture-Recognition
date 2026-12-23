@@ -1,0 +1,12 @@
+Mode: targeted
+Pose: BOARD_FACE_UP
+Overall: 20/20
+Accuracy: 1.0000
+
+3: 10/10 (100.0%)
+6: 10/10 (100.0%)
+
+Targeted >=80% per class: PASS
+
+Raw: /Users/nickpuzzo/Desktop/AirGesture-Recognition/results/numbers/board_pose_study_40ms/multisession/remediation/certification/numbers_0_9_40ms_remediated_targeted_BOARD_FACE_UP_20261205_174621_raw.csv
+Results: /Users/nickpuzzo/Desktop/AirGesture-Recognition/results/numbers/board_pose_study_40ms/multisession/remediation/certification/numbers_0_9_40ms_remediated_targeted_BOARD_FACE_UP_20261205_174621_results.csv

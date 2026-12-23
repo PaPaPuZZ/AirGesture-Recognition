@@ -1,0 +1,21 @@
+40 MS TARGETED REMEDIATION SUMMARY
+============================================================
+Strategy: pose_routed
+Feature mode: raw_plus_magnitude_288
+Model: Random Forest
+Base rows: 300
+Remediation rows: 120
+Diagnostic metrics: {'accuracy': 0.74, 'balanced_accuracy': 0.74, 'macro_f1': 0.7402830415104342}
+
+PER-POSE
+               pose  rows  accuracy  balanced_accuracy  macro_f1
+      BOARD_FACE_UP   100      0.56               0.56  0.540629
+    BOARD_FACE_DOWN   100      0.73               0.73  0.731779
+BOARD_FACE_VERTICAL   100      0.93               0.93  0.931728
+
+DIRECTIONS
+ held_out_base_round  train_base_rows  train_remediation_rows  test_rows  accuracy  balanced_accuracy  macro_f1
+                   1              150                     120        150  0.746667           0.746667  0.746225
+                   2              150                     120        150  0.733333           0.733333  0.724312
+
+Fresh certification is still required. Historical certification data were not loaded.

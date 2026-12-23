@@ -1,0 +1,18 @@
+Mode: full
+Pose: BOARD_FACE_VERTICAL
+Overall: 49/50
+Accuracy: 0.9800
+
+0: 5/5 (100.0%)
+1: 5/5 (100.0%)
+2: 5/5 (100.0%)
+3: 5/5 (100.0%)
+4: 5/5 (100.0%)
+5: 5/5 (100.0%)
+6: 4/5 (80.0%)
+7: 5/5 (100.0%)
+8: 5/5 (100.0%)
+9: 5/5 (100.0%)
+
+Raw: /Users/nickpuzzo/Desktop/AirGesture-Recognition/results/numbers/board_pose_study_40ms/multisession/remediation/certification/numbers_0_9_40ms_remediated_full_BOARD_FACE_VERTICAL_20261205_211655_raw.csv
+Results: /Users/nickpuzzo/Desktop/AirGesture-Recognition/results/numbers/board_pose_study_40ms/multisession/remediation/certification/numbers_0_9_40ms_remediated_full_BOARD_FACE_VERTICAL_20261205_211655_results.csv

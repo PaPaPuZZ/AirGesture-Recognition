@@ -1,0 +1,17 @@
+{
+  "task": "letters",
+  "finished": true,
+  "target": "PAPER",
+  "first_prediction_stream": "DAPBR",
+  "unresolved_first_prediction": null,
+  "final_output": "PAPER",
+  "valid_attempts_logged": 7,
+  "capture_failures": 0,
+  "retries": 2,
+  "corrections_and_backspaces": 0,
+  "wall_seconds": 104.4861387917772,
+  "first_stream_exact": false,
+  "final_exact": true,
+  "first_stream_CER": 0.4,
+  "final_CER": 0.0
+}

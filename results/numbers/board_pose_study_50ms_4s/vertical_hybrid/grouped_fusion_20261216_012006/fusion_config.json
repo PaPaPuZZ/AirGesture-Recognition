@@ -1,0 +1,20 @@
+{
+  "task": "numbers",
+  "classes": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "RF_weight": 0.9,
+  "CNN_weight": 0.1,
+  "protocol": "MPU6050_80X6_50MS_4S",
+  "features": 216,
+  "cnn_model": "results/numbers/board_pose_study_50ms_4s/vertical_cnn/epochs_60_seed_42/vertical_cnn.keras"
+}

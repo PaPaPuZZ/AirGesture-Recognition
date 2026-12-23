@@ -1,0 +1,1 @@
+attempt,position,prediction,rf_prediction,cnn_prediction,dtw_prediction,score,margin,capture_seconds,inference_ms,decision,accepted_character

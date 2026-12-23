@@ -1,0 +1,4 @@
+evaluation,correct,attempts,accuracy,balanced_accuracy,macro_f1
+NUM50_FACE_VERTICAL_TEST_01,48,50,0.96,0.96,0.9595959595959597
+NUM50_FACE_VERTICAL_TEST_02,48,50,0.96,0.96,0.9595959595959596
+certification_combined,96,100,0.96,0.96,0.9599248120300752

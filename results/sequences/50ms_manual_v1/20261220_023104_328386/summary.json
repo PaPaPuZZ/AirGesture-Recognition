@@ -1,0 +1,17 @@
+{
+  "task": "letters",
+  "finished": true,
+  "target": "THE QUICK BROWN FOX",
+  "first_prediction_stream": "TNFLE QUICMPK BROWN FOX ",
+  "unresolved_first_prediction": null,
+  "final_output": "THE QUICK BROWN FOX",
+  "valid_attempts_logged": 22,
+  "capture_failures": 1,
+  "retries": 2,
+  "corrections_and_backspaces": 5,
+  "wall_seconds": 554.187188334763,
+  "first_stream_exact": false,
+  "final_exact": true,
+  "first_stream_CER": 0.3157894736842105,
+  "final_CER": 0.0
+}

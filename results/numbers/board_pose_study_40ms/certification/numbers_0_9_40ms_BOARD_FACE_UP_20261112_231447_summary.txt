@@ -1,0 +1,19 @@
+Task: numbers_0_9
+Protocol: MPU6050_100X6_40MS_4S
+Pose: BOARD_FACE_UP
+Overall: 20/30
+Accuracy: 0.6667
+
+0: 0/3
+1: 3/3
+2: 2/3
+3: 2/3
+4: 3/3
+5: 1/3
+6: 1/3
+7: 3/3
+8: 3/3
+9: 2/3
+
+Raw data: /Users/nickpuzzo/Desktop/AirGesture-Recognition/results/numbers/board_pose_study_40ms/certification/numbers_0_9_40ms_BOARD_FACE_UP_20261112_231447_raw.csv
+Results: /Users/nickpuzzo/Desktop/AirGesture-Recognition/results/numbers/board_pose_study_40ms/certification/numbers_0_9_40ms_BOARD_FACE_UP_20261112_231447_results.csv

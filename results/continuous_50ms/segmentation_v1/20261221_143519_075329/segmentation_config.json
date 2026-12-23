@@ -1,0 +1,28 @@
+{
+  "config": {
+    "gravity_reference": 9.783066106975665,
+    "accel_on": 0.44281560708327866,
+    "accel_off": 0.28783014460413114,
+    "gyro_on": 0.28627628045410664,
+    "gyro_off": 0.18607958229516933
+  },
+  "sample_interval_ms": 50,
+  "smoothing_samples": 5,
+  "start_count": 3,
+  "stop_count": 12,
+  "minimum_samples": 7,
+  "maximum_samples": 80,
+  "pre_buffer_samples": 5,
+  "source_hashes": {
+    "STREAM_REST_01": "d6e35735db05d82451777bf63240568678e6a6651a309bf011fa407e24fdd29e",
+    "STREAM_MOTION_01": "54b2b9ad31919c3a3a3af7b393042f9ef8115052843fbc8dc92d82eccf17ca7f",
+    "STREAM_RELIABILITY_01": "18cf78c193016b78c7011495c08eda6397866855f68b3936aadf95679b8a6eca",
+    "STREAM_SEQUENCE_01": "260c4c1b36dab45f3e29586072f42e2750b6b003f7e09da2e0e4041dda2c5190"
+  },
+  "source_files": {
+    "STREAM_REST_01": "data/continuous_50ms/STREAM_REST_01/20261221_005730/stream.csv",
+    "STREAM_MOTION_01": "data/continuous_50ms/STREAM_MOTION_01/20261221_005912/stream.csv",
+    "STREAM_RELIABILITY_01": "data/continuous_50ms/STREAM_RELIABILITY_01/20261221_010056/stream.csv",
+    "STREAM_SEQUENCE_01": "data/continuous_50ms/STREAM_SEQUENCE_01/20261221_010504/stream.csv"
+  }
+}

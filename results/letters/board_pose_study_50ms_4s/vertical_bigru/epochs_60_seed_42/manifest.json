@@ -1,0 +1,43 @@
+{
+  "task": "letters",
+  "classes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z"
+  ],
+  "epochs": 60,
+  "seed": 42,
+  "tensorflow": "2.16.2",
+  "training_hashes": {
+    "data/letters/board_pose_study_50ms_4s/letters_A_Z_50ms_PaPaPuZZ_AZ50_FACE_VERTICAL_01_BOARD_FACE_VERTICAL.csv": "923cbac902508cd689cb2a7d2b3a1377f2251ef69b3fd55daf517e95e9b301f5",
+    "data/letters/board_pose_study_50ms_4s/letters_A_Z_50ms_PaPaPuZZ_AZ50_FACE_VERTICAL_02_BOARD_FACE_VERTICAL.csv": "e9245cca52133f5218f29b1efc62a4a8ab36d23b4dbb56172857cf45a0b35405",
+    "data/letters/board_pose_study_50ms_4s/letters_A_Z_50ms_PaPaPuZZ_AZ50_FACE_VERTICAL_03_BOARD_FACE_VERTICAL.csv": "709c2f46007be46e77c747847e5cef27ad5abe6ea23fbeb6e8d2afe31dbb489b"
+  },
+  "input_shape": [
+    80,
+    6
+  ]
+}

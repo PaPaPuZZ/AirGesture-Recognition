@@ -1,0 +1,17 @@
+{
+  "task": "letters",
+  "finished": true,
+  "target": "I CAN WRITE",
+  "first_prediction_stream": "I CAN WRRTE",
+  "unresolved_first_prediction": null,
+  "final_output": "I CAN WRITE",
+  "valid_attempts_logged": 10,
+  "capture_failures": 0,
+  "retries": 1,
+  "corrections_and_backspaces": 0,
+  "wall_seconds": 207.60277066752315,
+  "first_stream_exact": false,
+  "final_exact": true,
+  "first_stream_CER": 0.09090909090909091,
+  "final_CER": 0.0
+}

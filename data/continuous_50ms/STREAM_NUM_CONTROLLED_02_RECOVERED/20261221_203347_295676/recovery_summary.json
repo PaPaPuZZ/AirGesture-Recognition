@@ -1,0 +1,20 @@
+{
+  "source": "data/continuous_50ms/STREAM_NUM_CONTROLLED_02/20261221_192704/stream.csv",
+  "source_sha256": "c1d49ba75a435aa042656453b4d84dd79eaaaae310624166904701c036f76847",
+  "original_samples": 2769,
+  "recovered_samples": 1794,
+  "excluded_samples": 975,
+  "estimated_backlog_seconds": 48.661681124240374,
+  "clock_slope": 1.003321711959457,
+  "clock_fit_residual_p95_s": 0.0017846761888140605,
+  "device_duration_seconds": 89.65,
+  "sampling_frequency_hz": 20.0,
+  "missing_indices": 0,
+  "zero_acceleration_samples": 0,
+  "median_acceleration": 9.799638876721955,
+  "median_interval_ms": 50.0,
+  "maximum_interval_ms": 51.0,
+  "sensor_timing_validation_pass": true,
+  "gesture_boundaries_verified": false,
+  "formal_evaluation_approved": false
+}

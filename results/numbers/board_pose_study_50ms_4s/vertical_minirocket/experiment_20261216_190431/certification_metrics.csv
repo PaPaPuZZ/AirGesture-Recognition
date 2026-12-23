@@ -1,0 +1,4 @@
+evaluation,correct,attempts,accuracy_pct,macro_f1
+NUM50_FACE_VERTICAL_TEST_01,47,50,94.0,0.9395959595959595
+NUM50_FACE_VERTICAL_TEST_02,50,50,100.0,1.0
+certification_combined,97,100,97.0,0.9699498746867168
