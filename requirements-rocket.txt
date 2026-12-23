@@ -1,0 +1,16 @@
+aeon==1.1.0
+Deprecated==1.3.1
+joblib==1.4.2
+llvmlite==0.44.0
+numba==0.61.2
+numpy==1.26.4
+packaging==26.3
+pandas==2.2.3
+python-dateutil==4.0.0
+pytz==2026.6
+scikit-learn==1.5.2
+scipy==1.13.1
+threadpoolctl==3.8.0
+typing_extensions==4.16.0
+tzdata==2026.6
+wrapt==2.5.2
