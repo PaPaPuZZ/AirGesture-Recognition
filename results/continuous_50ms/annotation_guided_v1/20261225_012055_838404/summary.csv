@@ -1,0 +1,5 @@
+method,target,output,CER_percent,ensemble_correct,RF_correct,CNN_correct,DTW_correct,mean_active_coverage
+annotation_start,5831072946,5837072946,10.0,9,8,6,7,1.0
+annotation_center,5831072946,5937072946,20.0,8,7,7,7,0.8737980769230769
+activity_start,5831072946,5777072946,30.0,7,5,5,6,1.0
+activity_center,5831072946,7737072757,60.0,4,5,3,4,1.0
