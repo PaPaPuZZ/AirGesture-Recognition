@@ -1,0 +1,9 @@
+{
+  "target": "1177055829",
+  "completed_annotations": 10,
+  "stream_validation_pass": true,
+  "annotation_validation_pass": true,
+  "marker_method": "manual_spacebar_host_monotonic_poll_after_serial_read",
+  "unfinished_start_host_seconds": null,
+  "formal_evaluation_approved": false
+}

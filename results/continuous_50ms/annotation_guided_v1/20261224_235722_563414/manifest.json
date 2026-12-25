@@ -1,0 +1,34 @@
+{
+  "source": "data/continuous_50ms_annotated_v1/ANN_NUM_05/20261224_224839",
+  "source_hashes": {
+    "data/continuous_50ms_annotated_v1/ANN_NUM_05/20261224_224839/stream.csv": "c42c05d92c91807932b644d8e0004049e87a6d3001f73aa1800bcd9bf79cdcb2",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_05/20261224_224839/annotations.csv": "5be476bf810ce51d4f9bc1ce45a63e6a981f9f1a6c578434cdda0ddcb6b36f93",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_05/20261224_224839/annotation_summary.json": "144754f7db9dda5f71a0453ef1506c0fe95172016d72799ced151a023e64a3ad",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_05/20261224_224839/sensor_events.csv": "29c2b871bc0530bd2c47f8be825b4c5c80c0fb053c9d17b11822ab85bbf5fee3"
+  },
+  "frozen_config": "/Users/nicholaspuzzo/Desktop/AirGesture-Recognition/results/numbers/board_pose_study_50ms_4s/vertical_ensemble/experiment_20261216_144801/ensemble_config.json",
+  "protected_hashes": {
+    "/Users/nicholaspuzzo/Desktop/AirGesture-Recognition/results/numbers/board_pose_study_50ms_4s/frozen_ensemble_v1/manifest.json": "1a180103f7c6019477531f485a310874ef75cf1e54dc5a9f1ca5f2e0dadc6211",
+    "/Users/nicholaspuzzo/Desktop/AirGesture-Recognition/scripts/inference/ensemble_50ms.py": "03ff415d8451e82909fdfcf512100f681f0a57f16cdf532f09db421171e9df25",
+    "/Users/nicholaspuzzo/Desktop/AirGesture-Recognition/results/numbers/board_pose_study_50ms_4s/vertical_ensemble/experiment_20261216_144801/ensemble_config.json": "719c9c7778f3ffcd33ec4fe969d5e33e5d1548bea6843f27cb836f715eec635c",
+    "/Users/nicholaspuzzo/Desktop/AirGesture-Recognition/results/numbers/board_pose_study_50ms_4s/vertical_hybrid/grouped_fusion_20261216_012006/random_forest.pkl": "5d900c560ecbd22186709ccc31d35903f60873ef8a382ebd425530fec25d6e77",
+    "/Users/nicholaspuzzo/Desktop/AirGesture-Recognition/results/numbers/board_pose_study_50ms_4s/vertical_cnn/epochs_60_seed_42/vertical_cnn.keras": "2f0614aa5f6a8d02c753e9b794299148b4ce6117320f43caf33d6a0241b9708b",
+    "/Users/nicholaspuzzo/Desktop/AirGesture-Recognition/results/numbers/board_pose_study_50ms_4s/vertical_dtw/experiment_20261216_133331/dtw_model.npz": "538d07fc76512d7fa4065de3bcf5f191da69fb5ce92423bc8ea7ffb0eef27a4c",
+    "/Users/nicholaspuzzo/Desktop/AirGesture-Recognition/data/numbers/board_pose_study_50ms_4s/numbers_0_9_50ms_PaPaPuZZ_NUM50_FACE_VERTICAL_01_BOARD_FACE_VERTICAL.csv": "0989b978b39305dd6dd7f18bbb166f780acba94b16bc9f374bb7332c99d1a1e4",
+    "/Users/nicholaspuzzo/Desktop/AirGesture-Recognition/data/numbers/board_pose_study_50ms_4s/numbers_0_9_50ms_PaPaPuZZ_NUM50_FACE_VERTICAL_02_BOARD_FACE_VERTICAL.csv": "befd6486d0f461a6c02d3ed3ee5146a190d5fb34e8c1c43dd29574c505da011b",
+    "/Users/nicholaspuzzo/Desktop/AirGesture-Recognition/data/numbers/board_pose_study_50ms_4s/numbers_0_9_50ms_PaPaPuZZ_NUM50_FACE_VERTICAL_03_BOARD_FACE_VERTICAL.csv": "cf53ebcb870b31fcb4cc7edcb0ec4a34d74ae6716bbcdeef69b9ba96228141be",
+    "/Users/nicholaspuzzo/Desktop/AirGesture-Recognition/data/numbers/board_pose_study_50ms_4s/numbers_0_9_50ms_PaPaPuZZ_NUM50_FACE_VERTICAL_TEST_01_BOARD_FACE_VERTICAL.csv": "6f5a746d9d14ef6996d4ca8f8f81c2eb8a09583246e87785b80d1ed9486e8576",
+    "/Users/nicholaspuzzo/Desktop/AirGesture-Recognition/data/numbers/board_pose_study_50ms_4s/numbers_0_9_50ms_PaPaPuZZ_NUM50_FACE_VERTICAL_TEST_02_BOARD_FACE_VERTICAL.csv": "55d4024cc1a43e3bdd8ff3708950fd0cfa99ff2df8c5b27d02168a079599aa8d",
+    "/Users/nicholaspuzzo/Desktop/AirGesture-Recognition/data/continuous_50ms_annotated_v1/ANN_NUM_05/20261224_224839/stream.csv": "c42c05d92c91807932b644d8e0004049e87a6d3001f73aa1800bcd9bf79cdcb2",
+    "/Users/nicholaspuzzo/Desktop/AirGesture-Recognition/data/continuous_50ms_annotated_v1/ANN_NUM_05/20261224_224839/annotations.csv": "5be476bf810ce51d4f9bc1ce45a63e6a981f9f1a6c578434cdda0ddcb6b36f93",
+    "/Users/nicholaspuzzo/Desktop/AirGesture-Recognition/data/continuous_50ms_annotated_v1/ANN_NUM_05/20261224_224839/annotation_summary.json": "144754f7db9dda5f71a0453ef1506c0fe95172016d72799ced151a023e64a3ad",
+    "/Users/nicholaspuzzo/Desktop/AirGesture-Recognition/data/continuous_50ms_annotated_v1/ANN_NUM_05/20261224_224839/sensor_events.csv": "29c2b871bc0530bd2c47f8be825b4c5c80c0fb053c9d17b11822ab85bbf5fee3"
+  },
+  "gravity_reference": 9.775321090562038,
+  "thresholds": [
+    0.5,
+    0.4
+  ],
+  "window_samples": 80,
+  "formal_evaluation_approved": false
+}
