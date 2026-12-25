@@ -1,0 +1,37 @@
+{
+  "sessions": [
+    "ANN_NUM_03/20261224_102353",
+    "ANN_NUM_04/20261225_011407",
+    "ANN_NUM_05/20261224_224839"
+  ],
+  "acceleration_threshold": 0.35,
+  "gyroscope_threshold": 0.25,
+  "smoothing_samples": 5,
+  "gap_samples": 28,
+  "minimum_active_samples": 5,
+  "minimum_segment_samples": 20,
+  "window_samples": 80,
+  "candidate_offsets": [
+    -10,
+    0,
+    10
+  ],
+  "gravity_reference": "whole_recording_median",
+  "formal_evaluation_approved": false,
+  "frozen_weights": [
+    0.81,
+    0.09,
+    0.1
+  ],
+  "source_hashes": {
+    "data/continuous_50ms_annotated_v1/ANN_NUM_03/20261224_102353/stream.csv": "37ce9d875b2b8ad0031b61c953ad221fad3471e26294be6a4f242202d13821fe",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_03/20261224_102353/annotation_summary.json": "ecf85e3ae885f4df0aae236688e61afd71fa27039a71407c0b5e4456a46e2c05",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_03/20261224_102353/sensor_events.csv": "29c2b871bc0530bd2c47f8be825b4c5c80c0fb053c9d17b11822ab85bbf5fee3",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_04/20261225_011407/stream.csv": "15f54cea88a1029558437854619d673347930772703f69aa70b3f843f649535d",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_04/20261225_011407/annotation_summary.json": "bf4cb35542f623a65db19623aa7d48c31cedf261b685af0f919247cd51ae734c",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_04/20261225_011407/sensor_events.csv": "29c2b871bc0530bd2c47f8be825b4c5c80c0fb053c9d17b11822ab85bbf5fee3",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_05/20261224_224839/stream.csv": "c42c05d92c91807932b644d8e0004049e87a6d3001f73aa1800bcd9bf79cdcb2",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_05/20261224_224839/annotation_summary.json": "144754f7db9dda5f71a0453ef1506c0fe95172016d72799ced151a023e64a3ad",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_05/20261224_224839/sensor_events.csv": "29c2b871bc0530bd2c47f8be825b4c5c80c0fb053c9d17b11822ab85bbf5fee3"
+  }
+}
