@@ -1,0 +1,26 @@
+{
+  "development_only": true,
+  "source_hashes": {
+    "data/continuous_50ms_annotated_v1/ANN_NUM_03/20261224_102353/stream.csv": "37ce9d875b2b8ad0031b61c953ad221fad3471e26294be6a4f242202d13821fe",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_03/20261224_102353/annotations.csv": "79413468d761e89dc76b6c6b687fbea2a934db067e0066dad2393788d5aa5bd1",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_03/20261224_102353/annotation_summary.json": "ecf85e3ae885f4df0aae236688e61afd71fa27039a71407c0b5e4456a46e2c05",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_03/20261224_102353/sensor_events.csv": "29c2b871bc0530bd2c47f8be825b4c5c80c0fb053c9d17b11822ab85bbf5fee3",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_04/20261225_011407/stream.csv": "15f54cea88a1029558437854619d673347930772703f69aa70b3f843f649535d",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_04/20261225_011407/annotations.csv": "9fbeaf4f712e77945c7c2b47118522512d875859f8e0e8eb804a58bb1f6d8f2e",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_04/20261225_011407/annotation_summary.json": "bf4cb35542f623a65db19623aa7d48c31cedf261b685af0f919247cd51ae734c",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_04/20261225_011407/sensor_events.csv": "29c2b871bc0530bd2c47f8be825b4c5c80c0fb053c9d17b11822ab85bbf5fee3",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_05/20261224_224839/stream.csv": "c42c05d92c91807932b644d8e0004049e87a6d3001f73aa1800bcd9bf79cdcb2",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_05/20261224_224839/annotations.csv": "5be476bf810ce51d4f9bc1ce45a63e6a981f9f1a6c578434cdda0ddcb6b36f93",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_05/20261224_224839/annotation_summary.json": "144754f7db9dda5f71a0453ef1506c0fe95172016d72799ced151a023e64a3ad",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_05/20261224_224839/sensor_events.csv": "29c2b871bc0530bd2c47f8be825b4c5c80c0fb053c9d17b11822ab85bbf5fee3",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_06/20261225_231400/stream.csv": "2f1472a60fb40219b8eb35353f92937fdb53a14efb2fa5e44b5c1ee314b60268",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_06/20261225_231400/annotations.csv": "d7d24236b0b2c2e0575537dba7e9a88770f685a37f176e6dce156d202a3f3060",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_06/20261225_231400/annotation_summary.json": "de8c829df551c16d2da74453d0d6c7f414b435f117c2d76c3eb7fcfc115ab9b1",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_06/20261225_231400/sensor_events.csv": "29c2b871bc0530bd2c47f8be825b4c5c80c0fb053c9d17b11822ab85bbf5fee3",
+    "results/continuous_50ms/segmentation_sweep_v1/20261226_003507_606726/manifest.json": "19bdc97d5f2b2eca968f7f048bffd48d9af97b2d56aadcf08b4f836915ee31cf",
+    "results/continuous_50ms/segmentation_sweep_v1/20261226_003507_606726/segments.csv": "32657b326a79f435badf1a51cc3dba1ae237484f6c5d9802ef73043296a77733",
+    "results/continuous_50ms/segmentation_sweep_v1/20261226_003507_606726/cer.csv": "689b205739732f9daec07de4f4288a189cf864f7335c1a6caf254f986627c65e"
+  },
+  "script_hash": "c3659d9c1295d9a15a8f870dd1422ad2b4950632097c6a0c2bb1b2f2c6d2285b",
+  "inference": true
+}
