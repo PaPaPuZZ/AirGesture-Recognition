@@ -1,0 +1,6 @@
+method,variant,matched,mean_coverage_pct,other_gesture_overlap,clipped
+confidence,4s,75,84.9088401692272,2,0
+confidence,5s_forward,75,89.96229103410838,3,0
+confidence,5s_symmetric,75,92.25506385330513,4,0
+manual,4s,80,95.57998386285519,0,0
+manual,5s_forward,80,99.87135074547288,0,0

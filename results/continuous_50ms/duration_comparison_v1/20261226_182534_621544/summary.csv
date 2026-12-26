@@ -1,0 +1,6 @@
+method,variant,total,correct,edits,gains,losses,CER_pct
+confidence,4s,80,53,30,0,0,37.5
+confidence,5s_forward,80,33,49,1,21,61.25
+confidence,5s_symmetric,80,46,37,0,7,46.25
+manual,4s,80,67,13,0,0,16.25
+manual,5s_forward,80,49,31,4,22,38.75

@@ -1,0 +1,39 @@
+{
+  "source_hashes": {
+    "results/continuous_50ms/segmentation_sweep_v1/20261226_003507_606726/segments.csv": "32657b326a79f435badf1a51cc3dba1ae237484f6c5d9802ef73043296a77733",
+    "results/continuous_50ms/independent_validation_v1/20261226_161508_107653/segments.csv": "3b6637f4fcbd431594c323c8f27f1158cbe9017a68d8f28addc7ef5cf1c9a525",
+    "results/continuous_50ms/repeat_08_10_v1/20261226_175305_224779/segments.csv": "869ad9a84db421bf607340334537e61b71dd031bb092d1f8d05731a66ba1935f",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_03/20261224_102353/stream.csv": "37ce9d875b2b8ad0031b61c953ad221fad3471e26294be6a4f242202d13821fe",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_03/20261224_102353/annotations.csv": "79413468d761e89dc76b6c6b687fbea2a934db067e0066dad2393788d5aa5bd1",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_04/20261225_011407/stream.csv": "15f54cea88a1029558437854619d673347930772703f69aa70b3f843f649535d",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_04/20261225_011407/annotations.csv": "9fbeaf4f712e77945c7c2b47118522512d875859f8e0e8eb804a58bb1f6d8f2e",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_05/20261224_224839/stream.csv": "c42c05d92c91807932b644d8e0004049e87a6d3001f73aa1800bcd9bf79cdcb2",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_05/20261224_224839/annotations.csv": "5be476bf810ce51d4f9bc1ce45a63e6a981f9f1a6c578434cdda0ddcb6b36f93",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_06/20261225_231400/stream.csv": "2f1472a60fb40219b8eb35353f92937fdb53a14efb2fa5e44b5c1ee314b60268",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_06/20261225_231400/annotations.csv": "d7d24236b0b2c2e0575537dba7e9a88770f685a37f176e6dce156d202a3f3060",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_07/20261226_153123/stream.csv": "f06824649a398b100873b6d6a4c16bce8c812d6b95b89666af5b0a9635133be0",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_07/20261226_153123/annotations.csv": "c510190fedf09e3250c36cbc94e05e1b451ca93c3298a17b6c595a8eadcecb4f",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_08/20261226_153938/stream.csv": "58aa6f26de2f6b636f6d6f2d30bb04b8ca28d6442b1b5512ebe9e3c3ffbf0501",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_08/20261226_153938/annotations.csv": "f7e31a870d192730be6c8e9b81617c6e49b65c1b616de6e76fc4f014481d9ab3",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_09/20261226_154805/stream.csv": "e66ba152afddca06c4b450c5a0f2ef1c3f6b4bba9f12838b47c287b0fe0a76f4",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_09/20261226_154805/annotations.csv": "79245fd5abf4847c3727205a578d5c8c1e5d8db70adc27e6c5f147f82cb1108d",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_10/20261226_174329/stream.csv": "3d54d1308ba52d0c0db55efb484ae8542f800f58cf1dbe46d580794933a02e73",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_10/20261226_174329/annotations.csv": "b8e4c8e0abd477ecd2bc10880b6dc708b55226b22b35f8b8e58b386dc4bbf894",
+    "/Users/nicholaspuzzo/Desktop/AirGesture-Recognition/scripts/inference/window_alignment.py": "762d98df6b1b4d60b2ef9734ad958ed589d793c84ecda3d5b015ca4dfdf84c9e",
+    "scripts/inference/segment_sweep.py": "87e62b5ffd1dcdc8626b67680cce71b5365fdccb91c3604507a65923e14909d1",
+    "scripts/inference/compare_weights.py": "53c49f9806c9f59dc08935f12cdc9452b1fed6b81093ca9a2e6845d1961c31f7",
+    "scripts/inference/ensemble_50ms.py": "03ff415d8451e82909fdfcf512100f681f0a57f16cdf532f09db421171e9df25",
+    "scripts/inference/recognize_continuous_numbers_50ms.py": "a3a7e7bfc38b17eb091d9ae60de3019c3738c8bcf59f4f291a56bc9650d97051",
+    "results/continuous_50ms/window_alignment_v1/20261226_181459_420378/manifest.json": "9e706a7a144859870434eb4ad53feb6299a310e4cc94026330d2f82748ddbf04",
+    "results/continuous_50ms/window_alignment_v1/20261226_181459_420378/windows.csv": "89427f9a4086fd462426522042ee97f83cd2f882752ea1d33fce10e27fc59302",
+    "/Users/nicholaspuzzo/Desktop/AirGesture-Recognition/scripts/inference/five_second_windows.py": "51e138fd679176753d8ceda0ab43083c613b259c5878a2593ff8a8cb5c29f3cd"
+  },
+  "scope": "Retrospective. Confidence retains every original detection. Manual bypasses detection.",
+  "transform": "100 to 80 samples via resample_poly 4/5 line padding",
+  "variants": "Forward adds 20 samples at end. Symmetric adds 10 on each side. Clip at stream edges.",
+  "weights": [
+    0.81,
+    0.09,
+    0.1
+  ]
+}
