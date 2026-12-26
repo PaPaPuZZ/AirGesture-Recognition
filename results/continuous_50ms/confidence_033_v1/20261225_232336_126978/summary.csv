@@ -1,0 +1,7 @@
+session,method,target,output,emitted,edit_distance,CER_percent
+ANN_NUM_06,start,1716357821,455575917,9,8,80.0
+ANN_NUM_06,center,1716357821,744779951,9,8,80.0
+ANN_NUM_06,adaptive_score,1716357821,453578299,9,6,60.0
+ANN_NUM_06,adaptive_margin,1716357821,453578299,9,6,60.0
+ANN_NUM_06,score_ge_033,1716357821,453578299,9,6,60.0
+ANN_NUM_06,manual_start_diagnostic,1716357821,1756357829,10,2,20.0

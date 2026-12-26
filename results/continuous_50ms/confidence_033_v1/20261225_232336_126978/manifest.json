@@ -1,0 +1,32 @@
+{
+  "cutoff_inclusive": 0.33,
+  "evaluator_sha256": "a75a765c344acc146c2cc5c6d62539b583dab1f7e2d4cfe0993bf867ba69c016",
+  "sessions": [
+    "ANN_NUM_06/20261225_231400"
+  ],
+  "acceleration_threshold": 0.35,
+  "gyroscope_threshold": 0.25,
+  "smoothing_samples": 5,
+  "gap_samples": 28,
+  "minimum_active_samples": 5,
+  "minimum_segment_samples": 20,
+  "window_samples": 80,
+  "candidate_offsets": [
+    -10,
+    0,
+    10
+  ],
+  "gravity_reference": "whole_recording_median",
+  "formal_evaluation_approved": false,
+  "frozen_weights": [
+    0.81,
+    0.09,
+    0.1
+  ],
+  "source_hashes": {
+    "data/continuous_50ms_annotated_v1/ANN_NUM_06/20261225_231400/stream.csv": "2f1472a60fb40219b8eb35353f92937fdb53a14efb2fa5e44b5c1ee314b60268",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_06/20261225_231400/annotation_summary.json": "de8c829df551c16d2da74453d0d6c7f414b435f117c2d76c3eb7fcfc115ab9b1",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_06/20261225_231400/sensor_events.csv": "29c2b871bc0530bd2c47f8be825b4c5c80c0fb053c9d17b11822ab85bbf5fee3",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_06/20261225_231400/annotations.csv": "d7d24236b0b2c2e0575537dba7e9a88770f685a37f176e6dce156d202a3f3060"
+  }
+}
