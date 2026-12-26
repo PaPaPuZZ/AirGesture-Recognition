@@ -1,0 +1,52 @@
+{
+  "runs": {
+    "ANN_NUM_07/20261226_153123": "8173059264",
+    "ANN_NUM_08/20261226_153938": "4716820395",
+    "ANN_NUM_09/20261226_154805": "2915476083"
+  },
+  "source_hashes": {
+    "data/continuous_50ms_annotated_v1/ANN_NUM_07/20261226_153123/stream.csv": "f06824649a398b100873b6d6a4c16bce8c812d6b95b89666af5b0a9635133be0",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_07/20261226_153123/sensor_events.csv": "29c2b871bc0530bd2c47f8be825b4c5c80c0fb053c9d17b11822ab85bbf5fee3",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_07/20261226_153123/annotation_summary.json": "cec66956abf0fd5c8fd145098c736634fd45206d8919dc28ee75eb2064b16145",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_07/20261226_153123/annotations.csv": "c510190fedf09e3250c36cbc94e05e1b451ca93c3298a17b6c595a8eadcecb4f",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_08/20261226_153938/stream.csv": "58aa6f26de2f6b636f6d6f2d30bb04b8ca28d6442b1b5512ebe9e3c3ffbf0501",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_08/20261226_153938/sensor_events.csv": "29c2b871bc0530bd2c47f8be825b4c5c80c0fb053c9d17b11822ab85bbf5fee3",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_08/20261226_153938/annotation_summary.json": "a5bdf77d7780ac0e7319ce8c25b17be23058bc6ba81650450b242bf619da2c30",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_08/20261226_153938/annotations.csv": "f7e31a870d192730be6c8e9b81617c6e49b65c1b616de6e76fc4f014481d9ab3",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_09/20261226_154805/stream.csv": "e66ba152afddca06c4b450c5a0f2ef1c3f6b4bba9f12838b47c287b0fe0a76f4",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_09/20261226_154805/sensor_events.csv": "29c2b871bc0530bd2c47f8be825b4c5c80c0fb053c9d17b11822ab85bbf5fee3",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_09/20261226_154805/annotation_summary.json": "3d2228bdff9e48bbf4dbab9dad954e4e489b1c7679e7ef8e05072d667b5b617e",
+    "data/continuous_50ms_annotated_v1/ANN_NUM_09/20261226_154805/annotations.csv": "79245fd5abf4847c3727205a578d5c8c1e5d8db70adc27e6c5f147f82cb1108d",
+    "scripts/inference/validate_ann07_09.py": "50af55bad01070e793a393c41f97d80930d6ac837c7224d63e60834756f39020",
+    "scripts/inference/compare_weights.py": "53c49f9806c9f59dc08935f12cdc9452b1fed6b81093ca9a2e6845d1961c31f7",
+    "scripts/inference/segment_sweep.py": "87e62b5ffd1dcdc8626b67680cce71b5365fdccb91c3604507a65923e14909d1",
+    "scripts/inference/ensemble_50ms.py": "03ff415d8451e82909fdfcf512100f681f0a57f16cdf532f09db421171e9df25",
+    "scripts/inference/recognize_continuous_numbers_50ms.py": "a3a7e7bfc38b17eb091d9ae60de3019c3738c8bcf59f4f291a56bc9650d97051"
+  },
+  "weights_RF_CNN_DTW": {
+    "original": [
+      0.81,
+      0.09,
+      0.1
+    ],
+    "CNN50": [
+      0.3,
+      0.5,
+      0.2
+    ]
+  },
+  "segmentation_accel_gyro_gap_min": [
+    0.25,
+    0.3,
+    22,
+    28
+  ],
+  "smoothing": 5,
+  "gravity": "whole stream median",
+  "selector": "maximum original score, earliest tie",
+  "window_samples": 80,
+  "rejection": false,
+  "matching_iou": 0.3,
+  "primary": "sum of per-session edit distances / 30",
+  "scope": "Preliminary offline single-writer comparison"
+}

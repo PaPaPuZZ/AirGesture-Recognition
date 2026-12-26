@@ -1,0 +1,3 @@
+model,edits,total,CER_pct,correct
+original,12,30,40.0,18
+CNN50,12,30,40.0,18
