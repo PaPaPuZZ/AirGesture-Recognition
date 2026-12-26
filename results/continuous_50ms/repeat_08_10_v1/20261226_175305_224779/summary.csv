@@ -1,0 +1,3 @@
+session,target,output,edits,CER_pct,correct,recall_pct,detected,matched,miss,extra,merges,splits,overlap,after
+ANN_NUM_08,4716820395,5992397,7,70,2,60,7,6,4,1,4,0,2.625459406838288,1
+ANN_NUM_10,4716820395,47999233995,5,50,6,100,11,10,0,1,0,0,6.359362153884332,0
