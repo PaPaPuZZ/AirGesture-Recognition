@@ -1,0 +1,2 @@
+{"attempt": 1, "position": 1, "target": "1", "seconds": 4.009605749997718, "file": "attempt_001.csv", "error": "", "prediction": "1", "score": 0.564934020911826, "inference_s": 0.08450520800397499, "rf": "1", "cnn": "1", "dtw": "1", "correct": true}
+{"attempt": 2, "position": 2, "target": "0", "seconds": 4.0129418750002515, "file": "attempt_002.csv", "error": "", "prediction": "9", "score": 0.2546478293180466, "inference_s": 0.06460704100027215, "rf": "9", "cnn": "9", "dtw": "0", "correct": false}

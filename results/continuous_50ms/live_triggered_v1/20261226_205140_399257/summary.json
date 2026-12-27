@@ -1,0 +1,14 @@
+{
+  "port": "/dev/cu.usbmodem1101",
+  "target": "1011",
+  "digits": "",
+  "weights": [
+    0.81,
+    0.09,
+    0.1
+  ],
+  "correct": 0,
+  "rejected": 0,
+  "status": "stopped",
+  "integrity_after": true
+}

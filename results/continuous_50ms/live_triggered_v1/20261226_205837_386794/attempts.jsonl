@@ -1,0 +1,1 @@
+{"attempt": 1, "position": 1, "target": "1", "seconds": 4.013235958002042, "file": "attempt_001.csv", "error": "", "prediction": "9", "score": 0.2190835897922516, "inference_s": 0.08742204099689843, "rf": "7", "cnn": "9", "dtw": "1", "correct": false}

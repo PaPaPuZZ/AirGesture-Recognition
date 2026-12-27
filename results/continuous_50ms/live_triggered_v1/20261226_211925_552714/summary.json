@@ -1,0 +1,15 @@
+{
+  "port": "/dev/cu.usbmodem1101",
+  "target": "2026",
+  "digits": "28",
+  "weights": [
+    0.81,
+    0.09,
+    0.1
+  ],
+  "correct": 1,
+  "rejected": 0,
+  "status": "stopped",
+  "integrity_after": true,
+  "accuracy_pct": 50.0
+}
