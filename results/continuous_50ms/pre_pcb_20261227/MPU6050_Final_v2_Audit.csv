@@ -1,0 +1,73 @@
+attempt,task,block,position,target,status,samples,min_ms,max_ms,counter_gaps,rank,candidates,prediction,margin,rf_prediction,cnn_prediction,dtw_prediction,warnings,events
+1,digits,1,1,7,accepted,80,49,51,0,2,9 7 2,9,0.3318639224491775,9,9,7,[],"{""sync timeout"": 10, ""sync MPU6050_STREAM_READY_50MS"": 1, ""sync sample"": 1}"
+2,digits,1,2,1,accepted,80,49,51,0,1,1 9 7,1,0.18442464162707323,1,1,1,[],{}
+3,digits,1,3,9,accepted,80,49,51,0,1,9 7 1,9,0.3230479851873283,9,9,7,[],{}
+4,digits,1,4,3,accepted,80,49,51,0,1,3 9 2,3,0.0050861639567650885,9,2,3,[],{}
+5,digits,1,5,0,accepted,80,49,51,0,1,0 9 2,0,0.020445165315925606,0,9,0,[],{}
+6,digits,1,6,5,accepted,80,49,51,0,1,5 9 8,5,0.2512488368099126,5,5,5,[],"{""sync timeout"": 4, ""sync ERROR,INVALID_SENSOR"": 5, ""sync ERROR,SENSOR_RECOVERY"": 1, ""sync SENSOR_RECOVERY_OK"": 1}"
+7,digits,1,7,8,accepted,80,49,51,0,1,8 9 4,8,0.3569480534905014,8,8,8,[],{}
+8,digits,1,8,2,rejected,70,38,562,1,,,,,,,,[],"{""capture ERROR,INVALID_SENSOR"": 3, ""capture ERROR,SENSOR_RECOVERY"": 1, ""capture timeout"": 3, ""capture SENSOR_RECOVERY_OK"": 1}"
+9,digits,1,8,2,accepted,80,49,51,0,1,2 9 8,2,0.16578036026066306,2,2,2,[],{}
+10,digits,1,9,6,accepted,80,49,51,0,3,9 5 6,9,0.07251046265881453,9,9,7,[],{}
+11,digits,1,10,4,accepted,80,49,51,0,1,4 9 5,4,0.29327166779927794,4,4,4,[],{}
+12,digits,2,1,0,accepted,80,49,51,0,3,9 2 0,9,0.00906528599290482,2,9,2,[],"{""sync malformed"": 3, ""sync timeout"": 1}"
+13,digits,2,2,0,accepted,80,49,51,0,1,0 2 9,0,0.2733213828920581,0,0,0,[],{}
+14,digits,2,3,8,accepted,80,49,51,0,1,8 9 3,8,0.3039767199641324,8,8,8,[],{}
+15,digits,2,4,8,accepted,80,49,51,0,1,8 9 0,8,0.49067689188390723,8,8,8,[],{}
+16,digits,2,5,1,accepted,80,49,51,0,1,1 9 7,1,0.07750623142447227,9,1,1,[],{}
+17,digits,2,6,1,accepted,80,49,51,0,2,9 1 7,9,0.04615966759920126,9,9,1,[],{}
+18,alphabet,3,1,V,accepted,80,49,51,0,1,V U L,V,0.1679166240192842,V,V,U,[],{}
+19,alphabet,3,2,X,accepted,80,49,51,0,1,X M W,X,0.3483813531317013,X,Z,X,[],{}
+20,alphabet,3,3,Q,accepted,80,49,51,0,1,Q O T,Q,0.5372031249984792,Q,Q,Q,[],{}
+21,alphabet,3,4,D,accepted,80,49,51,0,2,P D R,P,0.01584292431275386,P,D,R,[],{}
+22,alphabet,3,5,B,rejected,70,38,562,1,,,,,,,,[],"{""capture ERROR,INVALID_SENSOR"": 3, ""capture ERROR,SENSOR_RECOVERY"": 1, ""capture timeout"": 3, ""capture SENSOR_RECOVERY_OK"": 1}"
+23,alphabet,3,5,B,accepted,80,49,51,0,2,R B E,R,0.017246743409558757,E,K,R,[],{}
+24,alphabet,3,6,W,accepted,80,49,51,0,1,W Y A,W,0.547328124998008,W,W,W,[],{}
+25,alphabet,3,7,T,accepted,80,49,51,0,1,T N Q,T,0.6207342138715928,T,T,T,[],{}
+26,alphabet,3,8,G,rejected,70,39,561,1,,,,,,,,[],"{""capture ERROR,INVALID_SENSOR"": 3, ""capture ERROR,SENSOR_RECOVERY"": 1, ""capture timeout"": 3, ""capture SENSOR_RECOVERY_OK"": 1}"
+27,alphabet,3,8,G,accepted,80,49,51,0,1,G Q N,G,0.33757489254116085,G,G,G,[],{}
+28,alphabet,3,9,P,review,80,49,51,0,1,P V R,P,0.054678797185006234,P,V,Y,"[[33, ""ax high magnitude""], [33, ""ax abrupt change""], [33, ""ay high magnitude""], [33, ""ay abrupt change""], [33, ""gx high magnitude""], [33, ""gx abrupt change""], [33, ""gy high magnitude""], [33, ""gy abrupt change""]]",{}
+29,alphabet,3,10,K,accepted,80,49,51,0,1,K M N,K,0.36754190294863054,K,K,K,[],{}
+30,alphabet,3,11,F,accepted,80,49,51,0,1,F R I,F,0.2695227428664321,F,F,F,[],{}
+31,alphabet,3,12,A,accepted,80,49,51,0,1,A Y W,A,0.29510906280510596,A,A,A,[],{}
+32,alphabet,3,13,C,accepted,80,49,51,0,1,C L G,C,0.04910819439788566,C,G,L,[],{}
+33,alphabet,4,1,O,accepted,80,49,51,0,1,O Q U,O,0.22243301533709742,U,Q,O,[],{}
+34,alphabet,4,2,I,accepted,80,49,51,0,1,I E B,I,0.5696872414336349,I,I,I,[],{}
+35,alphabet,4,3,N,accepted,80,49,51,0,1,N M A,N,0.30532912362374104,N,N,N,[],{}
+36,alphabet,4,4,R,review,80,49,51,0,1,R F P,R,0.2879021117582547,R,R,R,"[[34, ""ax high magnitude""], [34, ""ax abrupt change""], [38, ""ay high magnitude""], [38, ""ay abrupt change""], [38, ""gx high magnitude""], [38, ""gx abrupt change""]]","{""sync ERROR,INVALID_SENSOR"": 6, ""sync ERROR,SENSOR_RECOVERY"": 2, ""sync timeout"": 6, ""sync SENSOR_RECOVERY_OK"": 2}"
+37,alphabet,4,5,J,accepted,80,49,51,0,2,L J U,L,0.031906658554123224,J,F,L,[],{}
+38,alphabet,4,6,H,accepted,80,49,51,0,1,H K R,H,0.3454707428292158,H,H,H,[],{}
+39,alphabet,4,7,U,accepted,80,49,51,0,1,U L V,U,0.5464600471412318,U,U,U,[],{}
+40,alphabet,4,8,Z,accepted,80,49,51,0,1,Z R N,Z,0.1699280009324375,Z,Z,Z,[],{}
+41,alphabet,4,9,L,accepted,80,49,51,0,1,L U V,L,0.3212025335390895,L,U,L,[],{}
+42,alphabet,4,10,S,accepted,80,49,51,0,1,S A D,S,0.4545144358755242,S,S,S,[],{}
+43,alphabet,4,11,E,rejected,70,39,561,1,,,,,,,,[],"{""capture ERROR,INVALID_SENSOR"": 3, ""capture ERROR,SENSOR_RECOVERY"": 1, ""capture timeout"": 3, ""capture SENSOR_RECOVERY_OK"": 1}"
+44,alphabet,4,11,E,rejected,70,38,562,1,,,,,,,,[],"{""capture ERROR,INVALID_SENSOR"": 3, ""capture ERROR,SENSOR_RECOVERY"": 1, ""capture timeout"": 3, ""capture SENSOR_RECOVERY_OK"": 1}"
+45,alphabet,4,11,E,accepted,80,49,51,0,1,E I B,E,0.48269543596769615,E,E,E,[],{}
+46,alphabet,4,12,M,accepted,80,49,51,0,1,M H K,M,0.30086838645208414,M,M,M,[],{}
+47,alphabet,4,13,Y,rejected,70,49,51,0,,,,,,,,[],"{""capture ERROR,INVALID_SENSOR"": 3, ""capture ERROR,SENSOR_RECOVERY"": 1, ""capture timeout"": 3}"
+48,alphabet,4,13,Y,accepted,80,49,51,0,miss,M N K,M,0.07227824563896301,K,N,M,[],"{""sync SENSOR_RECOVERY_OK"": 1}"
+49,words,5,1,C,accepted,80,49,51,0,1,C L G,C,0.024984954443363377,L,N,C,[],{}
+50,words,5,2,L,accepted,80,49,51,0,1,L U J,L,0.268738924552986,L,U,L,[],{}
+51,words,5,3,O,accepted,80,49,51,0,1,O Q U,O,0.25197732198238376,O,Q,O,[],{}
+52,words,5,4,U,accepted,80,49,51,0,1,U L V,U,0.6190451740985072,U,U,U,[],"{""sync ERROR,INVALID_SENSOR"": 9, ""sync ERROR,SENSOR_RECOVERY"": 3, ""sync timeout"": 10, ""sync SENSOR_RECOVERY_OK"": 3}"
+53,words,5,5,D,accepted,80,49,51,0,3,R P D,R,0.19869551432085064,P,R,R,[],{}
+54,words,6,1,G,accepted,80,49,51,0,1,G U N,G,0.3810654201283962,G,G,G,[],{}
+55,words,6,2,R,rejected,70,38,562,1,,,,,,,,[],"{""capture ERROR,INVALID_SENSOR"": 3, ""capture ERROR,SENSOR_RECOVERY"": 1, ""capture timeout"": 3, ""capture SENSOR_RECOVERY_OK"": 1}"
+56,words,6,2,R,rejected,70,38,562,1,,,,,,,,[],"{""capture ERROR,INVALID_SENSOR"": 3, ""capture ERROR,SENSOR_RECOVERY"": 1, ""capture timeout"": 3, ""capture SENSOR_RECOVERY_OK"": 1}"
+57,words,6,2,R,rejected,70,38,562,1,,,,,,,,[],"{""capture ERROR,INVALID_SENSOR"": 3, ""capture ERROR,SENSOR_RECOVERY"": 1, ""capture timeout"": 3, ""capture SENSOR_RECOVERY_OK"": 1}"
+58,words,6,2,R,accepted,80,49,51,0,1,R P D,R,0.4912082264704323,R,R,R,[],{}
+59,words,6,3,E,rejected,70,38,562,1,,,,,,,,[],"{""capture ERROR,INVALID_SENSOR"": 3, ""capture ERROR,SENSOR_RECOVERY"": 1, ""capture timeout"": 3, ""capture SENSOR_RECOVERY_OK"": 1}"
+60,words,6,3,E,rejected,70,38,562,1,,,,,,,,[],"{""capture ERROR,INVALID_SENSOR"": 3, ""capture ERROR,SENSOR_RECOVERY"": 1, ""capture timeout"": 3, ""capture SENSOR_RECOVERY_OK"": 1}"
+61,words,6,3,E,accepted,80,49,51,0,1,E I K,E,0.15254999153408283,I,E,E,[],{}
+62,words,6,4,E,accepted,80,49,51,0,1,E K I,E,0.10969347366366233,I,E,K,[],{}
+63,words,6,5,N,accepted,80,49,51,0,1,N R M,N,0.14516647543899838,N,N,N,[],{}
+64,sentence,7,1,W,accepted,80,49,51,0,1,W X L,W,0.11566507258186401,W,W,W,[],{}
+65,sentence,7,2,E,accepted,80,49,51,0,1,E K I,E,0.13715800158011077,E,E,K,[],{}
+66,sentence,7,3,C,accepted,80,49,51,0,3,U L C,U,0.06586901465776387,L,L,U,[],{}
+67,sentence,7,4,A,accepted,80,49,51,0,1,A K M,A,0.4350752322211063,A,A,A,[],{}
+68,sentence,7,5,N,accepted,80,49,51,0,1,N M A,N,0.2450815367359125,N,N,N,[],{}
+69,sentence,7,6,D,accepted,80,49,51,0,3,R P D,R,0.24551393709471447,R,F,R,[],{}
+70,sentence,7,7,R,accepted,80,49,51,0,1,R F P,R,0.5364368566339834,R,R,R,[],{}
+71,sentence,7,8,A,accepted,80,49,51,0,1,A N M,A,0.5666819300692296,A,A,A,[],{}
+72,sentence,7,9,W,accepted,80,49,51,0,2,X W U,X,0.018332123367424014,X,X,W,[],{}
